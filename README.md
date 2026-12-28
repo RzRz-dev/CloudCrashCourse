@@ -4,6 +4,11 @@
 
 This is a **compact but deep** course: 8 theory modules, 6 hands-on labs, and a single capstone implemented on four providers. It is designed to be finished, not to cover every service in existence.
 
+## Start here
+
+- **[Part I — Theory: Provider-Independent Mental Models](01-theory/README.md)** — available now: 8 modules plus the capstone design review.
+- **Part II — Provider-Independent Labs** and **Part III — Provider Tracks** are not yet published in this repository. The plan below defines what they will contain.
+
 ---
 
 ## 1. What "done" looks like
